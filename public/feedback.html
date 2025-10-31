@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View all submitted feedback - Student Feedback Manager">
+    <title>Student Feedback Manager - All Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for better typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>📊 Student Feedback Manager</h1>
+            <p class="subtitle">View all submitted feedback 👀</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav-links">
+            <a href="/">Submit Feedback</a>
+            <a href="/feedback.html" class="active">View All Feedback</a>
+        </nav>
+
+        <!-- Statistics Card -->
+        <div class="stats-card">
+            <div class="stat">
+                <h3 id="totalFeedback">0</h3>
+                <p>Total Feedback</p>
+            </div>
+            <div class="stat">
+                <h3 id="averageRating">0.0</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+
+        <!-- Feedback List -->
+        <div class="card">
+            <div class="feedback-header">
+                <h2>All Feedback</h2>
+                <button class="btn btn-secondary" id="refreshBtn">🔄 Refresh</button>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Loading feedback...</p>
+            </div>
+
+            <!-- Feedback Container -->
+            <div id="feedbackContainer">
+                <!-- Feedback items will be dynamically inserted here -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <p>📭 No feedback submitted yet.</p>
+                <a href="/" class="btn btn-primary">Submit First Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="feedback.js"></script>
+</body>
+</html>
